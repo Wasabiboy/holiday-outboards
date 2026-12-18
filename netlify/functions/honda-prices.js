@@ -16,6 +16,7 @@ function mapModel(row) {
     prop: row.prop || '',
     fuel_tank: row.fuel_tank || '',
     dry_weight: row.dry_weight || '',
+    alternator: row.alternator || '',
     amp_charge: row.amp_charge || '',
     manual_start: !!row.manual_start,
     electric_start: !!row.electric_start,

@@ -389,3 +389,16 @@ body.modal-open{overflow:hidden}
   .bf150-features{grid-template-columns:1fr}
   .why-buy-grid{grid-template-columns:1fr}
 }
+
+/* ===== OTHER SUMMER OFFERS (specials.html) ===== */
+.other-offers-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:24px}
+.offer-card{background:var(--grey);border:1px solid #e2e8f0;border-top:4px solid var(--navy);border-radius:10px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.offer-tag{display:inline-block;align-self:flex-start;background:var(--navy);color:var(--white);font-size:.75rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:4px 10px;border-radius:4px}
+.offer-card h3{color:var(--navy);font-size:1.15rem;margin:2px 0 0}
+.offer-headline{color:var(--red,#cc0000);font-size:1.05rem;font-weight:700;margin:0}
+.offer-card p{color:#444;font-size:.92rem;line-height:1.5;margin:0}
+.offer-meta{font-size:.8rem;color:#666;margin-top:auto;padding-top:8px;border-top:1px solid #dde3ec}
+.offer-cta{display:inline-block;margin-top:6px;color:var(--navy);font-weight:700;font-size:.92rem;text-decoration:none}
+.offer-cta:hover{text-decoration:underline}
+.offers-footnote{margin-top:22px;font-size:.8rem;color:#666;line-height:1.5;text-align:center}
+@media(max-width:900px){.other-offers-grid{grid-template-columns:1fr}}
